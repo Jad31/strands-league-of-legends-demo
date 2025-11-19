@@ -1,0 +1,11 @@
+[project]
+name = "strands-league-of-legends-demo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "strands-agents[ollama]>=1.6.0",
+    "strands-agents-builder>=0.1.8",
+    "strands-agents-tools>=0.2.5",
+]
